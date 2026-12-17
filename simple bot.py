@@ -1,62 +1,57 @@
+import streamlit as st
 import wikipedia
 from duckduckgo_search import DDGS
-import datetime
-from transformers import pipeline
+from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
+from gtts import gTTS
+import io
 
-nlp = pipeline("text2text-generation", model="google/flan-t5-small")
+st.set_page_config(page_title="Omnexus AI", page_icon="🤖")
+st.title("Omnexus AI – Smart Voice Assistant")
 
-while True:
-    cmd = input("Query: ").lower()
-    if 'exit' in cmd: break
+@st.cache_resource
+def load_nlp():
+    model_name = "google/flan-t5-small"
+    tokenizer = AutoTokenizer.from_pretrained(model_name)
+    model = AutoModelForSeq2SeqLM.from_pretrained(model_name)
+    return tokenizer, model
 
-    # Extract & Merge
+tokenizer, model = load_nlp()
+
+def speak(text):
     try:
-        src = wikipedia.summary(cmd, sentences=1)
-    except:
-        src = ""
-    with DDGS() as ddgs:
-        src += " ".join([r['body'] for r in ddgs.text(cmd, max_results=2)])
+        tts = gTTS(text=text, lang="en")
+        audio_bytes = io.BytesIO()
+        tts.write_to_fp(audio_bytes)
+        audio_bytes.seek(0)
+        st.audio(audio_bytes, format="audio/mp3")
+    except Exception:
+        pass
 
-    # Transform & Speak
-    res = nlp(f"Summarize: {src}")[0]['generated_text']
-    print(f"Omnexus: {res}");
-    pyttsx3.speak(res)
+cmd = st.text_input("Ask me anything:")
 
-    # 1. MOVE INPUT INSIDE THE LOOP
-    command = input("Omnexus here, how can I assist you today: ").lower()
+if cmd:
+    with st.spinner("Searching and summarizing..."):
+        try:
+            src = wikipedia.summary(cmd, sentences=2)
+        except Exception:
+            src = ""
 
-    if 'time' in command:
-        x = datetime.now().strftime("%H:%M:%S")
-        y = f"Current time is {x}"
-        print(f"Omnexus: {y}")
-        speak(y)
+        try:
+            with DDGS() as ddgs:
+                results = list(ddgs.text(cmd, max_results=2))
+                src += " " + " ".join([r["body"] for r in results])
+        except Exception:
+            pass
 
+        if not src.strip():
+            src = "No external search results found."
 
-    def fast_ddgs_search():
-        """
-        Takes user input, searches DDGS, and displays results.
-        """
-        query = input("Enter search query (or 'q' to quit): ")
-        if query.lower() == 'q':
-            return False
+        prompt = f"Answer clearly using this context: {src[:1500]}\nQuestion: {cmd}"
+        inputs = tokenizer(prompt, return_tensors="pt", truncation=True, max_length=512)
+        outputs = model.generate(**inputs, max_new_tokens=150)
+        reply = tokenizer.decode(outputs[0], skip_special_tokens=True)
 
-        print(f"\nSearching for: {query}...\n")
+        st.subheader("Answer:")
+        st.write(reply)
+        speak(reply)
 
-        # Perform the search
-        with DDGS() as ddgs:
-            # 'max_results' limits results for speed
-            results = ddgs.text(query, max_results=3)
-
-            if not results:
-                print("No results found.")
-            else:
-                for i, result in enumerate(results, 1):
-                    print(f"{i}. {result['title']}")
-                    print(f"   {result['href']}")
-                    print(f"   {result['body'][:100]}...\n") # Snippet preview
-        return True
-
-    if __name__ == "__main__":
-        while True:
-            if not fast_ddgs_search():
-                break
