@@ -2,4 +2,8 @@ streamlit
 wikipedia
 duckduckgo-search
 transformers
+torch
+sentencepiece
+
+
 
