@@ -1,0 +1,5 @@
+streamlit
+wikipedia
+duckduckgo-search
+transformers
+
