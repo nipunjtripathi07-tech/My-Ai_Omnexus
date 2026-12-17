@@ -1,4 +1,3 @@
-import pyttsx3
 import wikipedia
 from duckduckgo_search import DDGS
 import datetime
