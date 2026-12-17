@@ -2,7 +2,11 @@
 
 **Omnexus AI** is a Python-based AI voice assistant that searches the web, retrieves information from Wikipedia, summarizes results using Hugging Face's FLAN-T5 model, and speaks responses using text-to-speech.
 
-**Check out live on:**https://omnexusai.streamlit.app/
+**Check out live on**https://omnexusai.streamlit.app/
+
+**DEMO**
+<img width="721" height="604" alt="image" src="https://github.com/user-attachments/assets/6ad8208d-d0e6-4549-afbd-334c5513f66b" />
+
 
 ## ✨ Features
 
