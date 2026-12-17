@@ -1,9 +1,10 @@
 streamlit
 wikipedia
-duckduckgo-search
+ddgs
 transformers
 torch
 sentencepiece
+
 
 
 
