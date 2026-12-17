@@ -32,7 +32,7 @@ if cmd:
         topic = clean_query(cmd)
         src_parts = []
 
-        # 1. Search Wikipedia using cleaned entity name
+        # 1. Try Wikipedia first (cleanest, safest source)
         try:
             hits = wikipedia.search(topic)
             if hits:
@@ -44,19 +44,22 @@ if cmd:
         except Exception:
             pass
 
-        # 2. Fetch live web snippets via DuckDuckGo
-        try:
-            results = DDGS().text(cmd, max_results=3)
-            for r in results:
-                if r.get("body"):
-                    src_parts.append(r["body"])
-        except Exception:
-            pass
+        # 2. Only use DuckDuckGo with strict SafeSearch if Wikipedia found nothing
+        if not src_parts:
+            try:
+                results = DDGS().text(cmd, max_results=3, safesearch="on")
+                for r in results:
+                    url = r.get("href", "").lower()
+                    body = r.get("body", "")
+                    if body and "reddit.com" not in url:
+                        src_parts.append(body)
+            except Exception:
+                pass
 
         context = " ".join(src_parts).strip()
 
         if not context:
-            reply = "I couldn't retrieve live search results for that query. Try asking with more specific keywords."
+            reply = "I couldn't retrieve safe, reliable search results for that query. Try asking another way."
         else:
             prompt = (
                 f"Read the context below and write a clear, accurate 2-3 sentence answer to the question.\n\n"
@@ -79,5 +82,4 @@ if cmd:
 
         with st.expander("View retrieved sources"):
             st.write(context if context else "No external context retrieved.")
-
 
