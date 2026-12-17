@@ -2,8 +2,6 @@ import streamlit as st
 import wikipedia
 from duckduckgo_search import DDGS
 from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
-from gtts import gTTS
-import io
 
 st.set_page_config(page_title="Omnexus AI", page_icon="🤖")
 st.title("Omnexus AI – Smart Voice Assistant")
