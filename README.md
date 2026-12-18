@@ -13,7 +13,6 @@
 - 🧠 **AI-Powered Summarization:** Uses Google's FLAN-T5-small model.
 - 🌐 **Web Search:** Retrieves information using DuckDuckGo.
 - 📚 **Wikipedia Integration:** Fetches information from Wikipedia.
-- 🔊 **Text-to-Speech:** Converts AI responses into spoken audio using pyttsx3.
 - ⏰ **Time Assistance:** Provides the current time.
 - 💬 **Interactive Interface:** Accepts text-based user queries.
 
@@ -21,10 +20,9 @@
 
 - Python
 - Hugging Face Transformers
-- FLAN-T5 Small
 - Wikipedia API
 - DuckDuckGo Search
-- pyttsx3
+
 
 ## 📦 Installation
 
