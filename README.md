@@ -56,6 +56,31 @@ Omnexus AI is an ongoing learning and development project. Please keep the follo
 
 Always verify important information using reliable sources.
 
+
+🤝 Contributing
+
+Contributions, suggestions, and feedback are welcome!
+
+If you would like to help improve Omnexus AI:
+
+1. Fork this repository.
+2. Create a new branch for your changes.
+3. Make your improvements or fix an issue.
+4. Test your changes to ensure everything works.
+5. Submit a Pull Request with a clear description of your changes.
+
+You can also contribute by:
+
+- Reporting bugs through GitHub Issues.
+- Suggesting new features.
+- Improving the user interface.
+- Helping improve answer accuracy.
+- Improving documentation.
+
+Every meaningful contribution helps make Omnexus AI better!
+
+Thank you for supporting the project. 🚀
+
 ⚙️ How It Works
 
 1. The user enters a question.
