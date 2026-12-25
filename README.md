@@ -1,80 +1,74 @@
-# 🤖 Omnexus AI – Smart Voice Assistant
+🤖 Omnexus AI
 
-**Omnexus AI** is a Python-based AI voice assistant that searches the web, retrieves information from Wikipedia, summarizes results using Hugging Face's FLAN-T5 model, and speaks responses using text-to-speech.
+An AI-powered research assistant that searches, retrieves, and summarizes information.
 
-**Check out live on**https://omnexusai.streamlit.app/
+Omnexus AI combines Google's FLAN-T5 model, Wikipedia, and DuckDuckGo search to help users explore topics through a simple interactive interface.
 
-**DEMO**
-<img width="721" height="604" alt="image" src="https://github.com/user-attachments/assets/6ad8208d-d0e6-4549-afbd-334c5513f66b" />
+🌐 "Try the Live Demo" (https://omnexusai.streamlit.app/)
 
+📦 "GitHub Repository" (https://github.com/nipunjtripathi07-tech/My-Ai_Omnexus)
 
-## ✨ Features
+✨ Features
 
-- 🧠 **AI-Powered Summarization:** Uses Google's FLAN-T5-small model.
-- 🌐 **Web Search:** Retrieves information using DuckDuckGo.
-- 📚 **Wikipedia Integration:** Fetches information from Wikipedia.
-- ⏰ **Time Assistance:** Provides the current time.
-- 💬 **Interactive Interface:** Accepts text-based user queries.
+- 🧠 AI Summarization: Uses Google's FLAN-T5-base model.
+- 🌍 Information Retrieval: Searches Wikipedia for relevant information.
+- 🔎 Web Search Fallback: Uses DuckDuckGo when Wikipedia doesn't return information.
+- 💬 Interactive Interface: Ask questions through a Streamlit interface.
+- 📖 Retrieved Context: Inspect the information used to generate an answer.
 
-## 🛠️ Technologies Used
+🛠️ Tech Stack
 
 - Python
+- Streamlit
 - Hugging Face Transformers
+- FLAN-T5
+- PyTorch
 - Wikipedia API
 - DuckDuckGo Search
 
+🚀 Getting Started
 
-## 📦 Installation
+1. Clone the repository
 
-1. Clone the repository:
+git clone https://github.com/nipunjtripathi07-tech/My-Ai_Omnexus.git
 
-   ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
-   ```
+2. Enter the project directory
 
-2. Navigate to the project folder:
+cd My-Ai_Omnexus
 
-   ```bash
-   cd Omnexus-AI
-   ```
+3. Install dependencies
 
-3. Install the required libraries:
+pip install -r requirements.txt
 
-   ```bash
-   pip install pyttsx3 wikipedia duckduckgo-search transformers torch
-   ```
+4. Run Omnexus AI
 
-## 🚀 Run the Project
+streamlit run "simple bot.py"
 
-```bash
-python main.py
-```
+⚙️ How It Works
 
-Ask Omnexus questions and receive summarized, spoken responses.
+1. The user enters a question.
+2. Omnexus searches Wikipedia for relevant information.
+3. If Wikipedia doesn't return usable information, it tries DuckDuckGo.
+4. Retrieved context is passed to FLAN-T5.
+5. The generated answer is displayed in the interface.
 
-## 🔮 Future Improvements
+🔭 Future Roadmap
 
-- Voice input and speech recognition.
-- Improved conversational memory.
-- More advanced AI models.
-- Better search accuracy.
-- A graphical user interface.
+- [ ] Voice input and speech output
+- [ ] Conversation memory
+- [ ] Source links and references
+- [ ] Improved answer accuracy
+- [ ] Better user interface
+- [ ] More advanced AI models
 
-## 👨‍💻 About the Developer
+👨‍💻 Developer
 
-Hi! I'm **Nipunj  Tripathi**, a 13-year-old boy passionate about programming, Artificial Intelligence (AI), and Machine Learning (ML).
+Created by Nipunj Tripathi, a student developer interested in Python, Artificial Intelligence, and Machine Learning.
 
-I love exploring new technologies, building projects, solving problems, and turning creative ideas into reality through code.
+Omnexus AI is an ongoing learning and development project.
 
-### 🚀 My Interests
-- Python Programming
-- Artificial Intelligence
-- Machine Learning
-- Web Development
-- Building AI-powered applications
+⭐ Support the Project
 
-**My Goal:** To keep learning, building, and creating innovative technology that makes a difference.
+If you find Omnexus AI useful, consider giving the repository a star!
 
-*"Age is just a number when it comes to innovation!"*
-
-⭐ If you find this project interesting, consider giving it a star!
+Your feedback and suggestions are welcome. Contributions are appreciated.
