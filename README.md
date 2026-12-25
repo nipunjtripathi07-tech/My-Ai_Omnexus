@@ -44,6 +44,18 @@ pip install -r requirements.txt
 
 streamlit run "simple bot.py"
 
+⚠️ Limitations
+
+Omnexus AI is an ongoing learning and development project. Please keep the following limitations in mind:
+
+- AI Accuracy: FLAN-T5 may generate incorrect, incomplete, or misleading answers.
+- Source Reliability: Retrieved information depends on the availability and accuracy of Wikipedia and DuckDuckGo results.
+- Context Limitations: Answers are based on the information retrieved for the current query and may lack deeper context.
+- No Guaranteed Real-Time Accuracy: Search results may not always reflect the latest information.
+- Experimental Project: The application is still being improved, so occasional errors or unexpected responses may occur.
+
+Always verify important information using reliable sources.
+
 ⚙️ How It Works
 
 1. The user enters a question.
