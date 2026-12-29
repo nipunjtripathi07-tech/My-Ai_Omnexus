@@ -1,111 +1,208 @@
-🤖 Omnexus AI
+✦ OMNEXUS AI
 
-An AI-powered research assistant that searches, retrieves, and summarizes information.
+<h3 align="center">Intelligence. Connected.</h3><p align="center">
+  <strong>An AI-powered research assistant built to help you explore, retrieve and understand information.</strong>
+</p><p align="center">
+  <a href="https://omnexusai.streamlit.app/">🚀 LIVE DEMO</a> •
+  <a href="https://github.com/nipunjtripathi07-tech/My-Ai_Omnexus">⭐ GITHUB REPOSITORY</a> •
+  <a href="https://github.com/nipunjtripathi07-tech/My-Ai_Omnexus/issues">🐛 REPORT AN ISSUE</a>
+</p><p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI-FLAN--T5-8B5CF6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Interface-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Experimental-06B6D4?style=for-the-badge" />
+</p>---
 
-Omnexus AI combines Google's FLAN-T5 model, Wikipedia, and DuckDuckGo search to help users explore topics through a simple interactive interface.
+◈ About the Project
 
-🌐 "Try the Live Demo" (https://omnexusai.streamlit.app/)
+What if researching information could feel simpler?
 
-📦 "GitHub Repository" (https://github.com/nipunjtripathi07-tech/My-Ai_Omnexus)
+Omnexus AI brings together artificial intelligence and information retrieval in one interactive experience.
 
-✨ Features
+Powered by Google's FLAN-T5 model, Wikipedia and DuckDuckGo Search, it aims to transform user queries and retrieved information into understandable AI-generated responses.
 
-- 🧠 AI Summarization: Uses Google's FLAN-T5-base model.
-- 🌍 Information Retrieval: Searches Wikipedia for relevant information.
-- 🔎 Web Search Fallback: Uses DuckDuckGo when Wikipedia doesn't return information.
-- 💬 Interactive Interface: Ask questions through a Streamlit interface.
-- 📖 Retrieved Context: Inspect the information used to generate an answer.
+«Explore beyond search. Discover beyond answers.»
 
-🛠️ Tech Stack
+---
 
-- Python
-- Streamlit
-- Hugging Face Transformers
-- FLAN-T5
-- PyTorch
-- Wikipedia API
-- DuckDuckGo Search
+◈ The Experience
 
-🚀 Getting Started
+Capability| Description
+🧠 AI Intelligence| FLAN-T5-powered text generation
+🔍 Information Retrieval| Retrieves information through Wikipedia
+🌐 Web Discovery| DuckDuckGo Search integration
+✨ AI Responses| Processes supplied information into responses
+💻 Interactive Interface| Accessible Streamlit experience
 
-1. Clone the repository
+---
+
+◈ Inside the Architecture
+
+The Intelligence Pipeline
+
+Omnexus AI combines retrieval and generation into a connected workflow.
+
+How the Pipeline Works
+
+01 — Input
+
+The user submits a research question.
+
+02 — Retrieval
+
+The application retrieves information using its available information sources.
+
+03 — Context
+
+Retrieved information is collected for further processing.
+
+04 — Intelligence
+
+The FLAN-T5 model processes the supplied context.
+
+05 — Output
+
+The generated response is presented through the Streamlit interface.
+
+---
+
+◈ Technology Behind Omnexus
+
+Layer| Technology
+Language| Python
+AI Model| Google FLAN-T5
+Model Integration| Hugging Face Transformers
+Deep Learning| PyTorch
+Information Source| Wikipedia
+Search Integration| DuckDuckGo
+User Interface| Streamlit
+
+---
+
+◈ Get Started
+
+Want to explore the project locally?
+
+01. Clone
 
 git clone https://github.com/nipunjtripathi07-tech/My-Ai_Omnexus.git
 
-2. Enter the project directory
+02. Enter the directory
 
 cd My-Ai_Omnexus
 
-3. Install dependencies
+03. Install dependencies
 
 pip install -r requirements.txt
 
-4. Run Omnexus AI
+04. Launch Omnexus
 
 streamlit run "simple bot.py"
 
-⚠️ Limitations
+---
 
-Omnexus AI is an ongoing learning and development project. Please keep the following limitations in mind:
+◈ Project Structure
 
-- AI Accuracy: FLAN-T5 may generate incorrect, incomplete, or misleading answers.
-- Source Reliability: Retrieved information depends on the availability and accuracy of Wikipedia and DuckDuckGo results.
-- Context Limitations: Answers are based on the information retrieved for the current query and may lack deeper context.
-- No Guaranteed Real-Time Accuracy: Search results may not always reflect the latest information.
-- Experimental Project: The application is still being improved, so occasional errors or unexpected responses may occur.
+My-Ai_Omnexus/
+│
+├── simple bot.py
+├── requirements.txt
+├── README.md
+├── CONTRIBUTING.md
+└── LICENSE
 
-Always verify important information using reliable sources.
+Illustrative structure. Adjust it to match the actual repository files.
 
+---
 
-🤝 Contributing
+◈ Limitations & Transparency
 
-Contributions, suggestions, and feedback are welcome!
+Omnexus AI is an experimental AI research project.
 
-If you would like to help improve Omnexus AI:
+- AI-generated responses may contain inaccurate information.
+- Retrieved information may be incomplete or outdated.
+- Model performance depends on the quality of supplied context.
+- External search services may occasionally be unavailable.
+- Important information should always be verified using reliable sources.
 
-1. Fork this repository.
-2. Create a new branch for your changes.
-3. Make your improvements or fix an issue.
-4. Test your changes to ensure everything works.
-5. Submit a Pull Request with a clear description of your changes.
+AI-generated responses should not be treated as guaranteed facts.
 
-You can also contribute by:
+---
 
-- Reporting bugs through GitHub Issues.
-- Suggesting new features.
-- Improving the user interface.
-- Helping improve answer accuracy.
-- Improving documentation.
+◈ The Road Ahead
 
-Every meaningful contribution helps make Omnexus AI better!
+The project has room to evolve.
 
-Thank you for supporting the project. 🚀
+- [ ] Improve information retrieval.
+- [ ] Enhance response quality.
+- [ ] Improve source transparency.
+- [ ] Refine the interface and user experience.
+- [ ] Explore additional AI models.
+- [ ] Investigate conversational memory.
+- [ ] Explore voice-based interaction.
 
-⚙️ How It Works
+These are future development goals, not existing features.
 
-1. The user enters a question.
-2. Omnexus searches Wikipedia for relevant information.
-3. If Wikipedia doesn't return usable information, it tries DuckDuckGo.
-4. Retrieved context is passed to FLAN-T5.
-5. The generated answer is displayed in the interface.
+---
 
-🔭 Future Roadmap
+◈ Build With Us
 
-- [ ] Voice input and speech output
-- [ ] Conversation memory
-- [ ] Source links and references
-- [ ] Improved answer accuracy
-- [ ] Better user interface
-- [ ] More advanced AI models
+Omnexus AI is open to ideas, improvements and meaningful contributions.
 
-👨‍💻 Developer
+Whether you're a Python developer, AI enthusiast, student or open-source contributor, your ideas are welcome.
 
-Created by Nipunj Tripathi, a student developer interested in Python, Artificial Intelligence, and Machine Learning.
+Contribution Steps
 
-Omnexus AI is an ongoing learning and development project.
+1. Fork the repository.
+2. Create a feature branch.
+3. Implement and test your changes.
+4. Commit your improvements.
+5. Push your branch.
+6. Open a Pull Request.
 
-⭐ Support the Project
+git checkout -b feature/your-feature
 
-If you find Omnexus AI useful, consider giving the repository a star!
+git add .
+git commit -m "Add: your feature"
 
-Your feedback and suggestions are welcome. Contributions are appreciated.
+git push origin feature/your-feature
+
+Read "CONTRIBUTING.md" (CONTRIBUTING.md) before submitting your contribution.
+
+Have an idea? "Start a discussion through GitHub Issues" (https://github.com/nipunjtripathi07-tech/My-Ai_Omnexus/issues).
+
+---
+
+◈ Meet the Creator
+
+Nipunj Tripathi
+
+Creator and developer of Omnexus AI.
+
+An independent project built through curiosity, experimentation and a passion for artificial intelligence and software development.
+
+---
+
+◈ Be Part of the Journey
+
+If Omnexus AI interests you:
+
+- ⭐ Star the repository.
+- 🍴 Fork and experiment.
+- 🚀 Explore the live demo.
+- 🤝 Contribute improvements.
+- 📢 Share it with the developer community.
+
+Every genuine contribution makes open-source development stronger.
+
+---
+
+<p align="center">✦ OMNEXUS AI
+
+Intelligence. Connected.
+
+Explore. Retrieve. Understand.
+
+Built with curiosity. Powered by AI.
+
+</p>
