@@ -1,208 +1,285 @@
-✦ OMNEXUS AI
+🤖 OMNEXUS AI
 
-<h3 align="center">Intelligence. Connected.</h3><p align="center">
-  <strong>An AI-powered research assistant built to help you explore, retrieve and understand information.</strong>
+<p align="center">
+  <br>
+  <img src="assets/omnexus-banner.png" width="100%" alt="Omnexus AI Banner">
+  <br><br>
+  <strong>INTELLIGENCE, CONNECTED.</strong>
+  <br>
+  Explore. Retrieve. Understand.
+  <br><br>
+  An AI-powered research assistant combining information retrieval and language generation.
+  <br><br>
+  <a href="https://omnexusai.streamlit.app/"><strong>🚀 EXPLORE LIVE DEMO</strong></a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/nipunjtripathi07-tech/My-Ai_Omnexus">SOURCE CODE</a>
 </p><p align="center">
-  <a href="https://omnexusai.streamlit.app/">🚀 LIVE DEMO</a> •
-  <a href="https://github.com/nipunjtripathi07-tech/My-Ai_Omnexus">⭐ GITHUB REPOSITORY</a> •
-  <a href="https://github.com/nipunjtripathi07-tech/My-Ai_Omnexus/issues">🐛 REPORT AN ISSUE</a>
-</p><p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI-FLAN--T5-8B5CF6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Interface-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Experimental-06B6D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/FLAN--T5-8B5CF6?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
+  <img src="https://img.shields.io/badge/Open%20Source-Explore-16A34A?style=for-the-badge">
 </p>---
 
-◈ About the Project
+**ABOUT OMNEXUS**
 
-What if researching information could feel simpler?
+<table>
+<tr>
+<td>Research. Reimagined.
 
-Omnexus AI brings together artificial intelligence and information retrieval in one interactive experience.
+Omnexus AI is an experimental AI research assistant that brings together information retrieval and AI-generated responses.
 
-Powered by Google's FLAN-T5 model, Wikipedia and DuckDuckGo Search, it aims to transform user queries and retrieved information into understandable AI-generated responses.
+Powered by Google's FLAN-T5 model, Wikipedia and DuckDuckGo Search, the project explores how external information and language models can work together.
 
-«Explore beyond search. Discover beyond answers.»
+One interface. Multiple information sources. AI-assisted understanding.
 
----
+</td>
+</tr>
+</table> 
+**EXPERIENCE THE APPLICATION**
 
-◈ The Experience
+See Omnexus AI in action on omnexusai.streamlit.app 
 
-Capability| Description
-🧠 AI Intelligence| FLAN-T5-powered text generation
-🔍 Information Retrieval| Retrieves information through Wikipedia
-🌐 Web Discovery| DuckDuckGo Search integration
-✨ AI Responses| Processes supplied information into responses
-💻 Interactive Interface| Accessible Streamlit experience
-
----
-
-◈ Inside the Architecture
-
-The Intelligence Pipeline
-
-Omnexus AI combines retrieval and generation into a connected workflow.
-
-How the Pipeline Works
-
-01 — Input
-
-The user submits a research question.
-
-02 — Retrieval
-
-The application retrieves information using its available information sources.
-
-03 — Context
-
-Retrieved information is collected for further processing.
-
-04 — Intelligence
-
-The FLAN-T5 model processes the supplied context.
-
-05 — Output
-
-The generated response is presented through the Streamlit interface.
+<p align="center">
+  <img src="assets/omnexus-demo.gif" width="100%" alt="Omnexus AI application demonstration">
+</p><p align="center">
+  <sub>A demonstration of the application interface and its workflow.</sub>
+</p>«Replace this GIF with an actual screen recording of your running application.»
 
 ---
 
-◈ Technology Behind Omnexus
+◈ **CORE CAPABILITIES**
 
-Layer| Technology
-Language| Python
-AI Model| Google FLAN-T5
-Model Integration| Hugging Face Transformers
-Deep Learning| PyTorch
-Information Source| Wikipedia
-Search Integration| DuckDuckGo
-User Interface| Streamlit
+<table>
+<tr>
+<td width="50%" valign="top">🧠 AI Generation
+
+Uses Google's FLAN-T5 model to generate text responses from supplied context.
+
+</td>
+<td width="50%" valign="top">🔎 Information Retrieval
+
+Integrates Wikipedia to discover relevant information.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">🌐 Web Discovery
+
+Integrates DuckDuckGo Search for web information discovery.
+
+</td>
+<td width="50%" valign="top">💻 Interactive Interface
+
+Provides an accessible research experience using Streamlit.
+
+</td>
+</tr>
+</table>---
+
+◈ **HOW IT WORKS**
+
+From query to response
+
+<table>
+<tr>
+<td align="center" width="33%">
+<h3>01</h3>
+<strong>INPUT</strong>
+<br><sub>User submits a question.</sub>
+</td>
+<td align="center" width="33%">
+<h3>02</h3>
+<strong>RETRIEVAL</strong>
+<br><sub>Information is retrieved.</sub>
+</td>
+<td align="center" width="33%">
+<h3>03</h3>
+<strong>PROCESSING</strong>
+<br><sub>Context is prepared.</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<h3>04</h3>
+<strong>AI MODEL</strong>
+<br><sub>FLAN-T5 processes context.</sub>
+</td>
+<td align="center">
+<h3>05</h3>
+<strong>GENERATION</strong>
+<br><sub>A response is generated.</sub>
+</td>
+<td align="center">
+<h3>06</h3>
+<strong>OUTPUT</strong>
+<br><sub>Result is displayed.</sub>
+</td>
+</tr>
+</table>---
+
+◈ **TECHNOLOGY STACK**
+
+<table>
+<tr>
+<td align="center" width="25%">
+<img src="https://cdn.simpleicons.org/python/3776AB" width="38" alt="Python">
+<br><strong>Python</strong>
+<br><sub>Core language</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="38" alt="Hugging Face">
+<br><strong>Transformers</strong>
+<br><sub>Model integration</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://cdn.simpleicons.org/pytorch/EE4C2C" width="38" alt="PyTorch">
+<br><strong>PyTorch</strong>
+<br><sub>Deep learning</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="38" alt="Streamlit">
+<br><strong>Streamlit</strong>
+<br><sub>User interface</sub>
+</td>
+</tr>
+</table>Additional integrations: Wikipedia and DuckDuckGo Search.
 
 ---
 
-◈ Get Started
+◈ **INSTALLATION**
 
-Want to explore the project locally?
+Get started locally
 
-01. Clone
+01 — Clone the repository
 
 git clone https://github.com/nipunjtripathi07-tech/My-Ai_Omnexus.git
 
-02. Enter the directory
+02 — Enter the project directory
 
 cd My-Ai_Omnexus
 
-03. Install dependencies
+03 — Install dependencies
 
 pip install -r requirements.txt
 
-04. Launch Omnexus
+04 — Run the application
 
 streamlit run "simple bot.py"
 
 ---
 
-◈ Project Structure
-
+◈ **PROJECT STRUCTURE**
+<div>
 My-Ai_Omnexus/
 │
 ├── simple bot.py
 ├── requirements.txt
 ├── README.md
 ├── CONTRIBUTING.md
-└── LICENSE
+</div>
 
-Illustrative structure. Adjust it to match the actual repository files.
+◈ **LIMITATIONS**
 
----
+<table>
+<tr>
+<td>AI-generated responses
 
-◈ Limitations & Transparency
+Responses may contain inaccuracies or incomplete information.
 
-Omnexus AI is an experimental AI research project.
+</td>
+</tr>
+<tr>
+<td>Retrieval quality
 
-- AI-generated responses may contain inaccurate information.
-- Retrieved information may be incomplete or outdated.
-- Model performance depends on the quality of supplied context.
-- External search services may occasionally be unavailable.
-- Important information should always be verified using reliable sources.
+Retrieved information may not always be relevant or up to date.
 
-AI-generated responses should not be treated as guaranteed facts.
+</td>
+</tr>
+<tr>
+<td>Model constraints
 
----
+**FLAN-T5 has limitations when processing complex questions.**
 
-◈ The Road Ahead
+</td>
+</tr>
+<tr>
+<td>External dependencies
 
-The project has room to evolve.
+Search services and external sources may experience interruptions.
+
+</td>
+</tr>
+</table>Always independently verify important information.
+
+
+◈ **ROADMAP**
+
+Where the project is heading
 
 - [ ] Improve information retrieval.
 - [ ] Enhance response quality.
 - [ ] Improve source transparency.
-- [ ] Refine the interface and user experience.
+- [ ] Refine the interface.
 - [ ] Explore additional AI models.
 - [ ] Investigate conversational memory.
 - [ ] Explore voice-based interaction.
+- [ ] Improve application performance.
 
-These are future development goals, not existing features.
 
----
 
-◈ Build With Us
+◈ **CONTRIBUTE**
 
-Omnexus AI is open to ideas, improvements and meaningful contributions.
+Open source. Open possibilities.
 
-Whether you're a Python developer, AI enthusiast, student or open-source contributor, your ideas are welcome.
+Have an idea? Found a bug? Want to improve something?
 
-Contribution Steps
+Contributions are welcome.
 
 1. Fork the repository.
-2. Create a feature branch.
-3. Implement and test your changes.
-4. Commit your improvements.
-5. Push your branch.
-6. Open a Pull Request.
+
+2. Create your branch.
 
 git checkout -b feature/your-feature
 
+3. Commit your changes.
+
 git add .
-git commit -m "Add: your feature"
+git commit -m "Add: your improvement"
+
+4. Push your branch.
 
 git push origin feature/your-feature
 
-Read "CONTRIBUTING.md" (CONTRIBUTING.md) before submitting your contribution.
+5. Submit a Pull Request.
 
-Have an idea? "Start a discussion through GitHub Issues" (https://github.com/nipunjtripathi07-tech/My-Ai_Omnexus/issues).
+See "CONTRIBUTING.md" (CONTRIBUTING.md) for contribution guidelines.
 
 ---
 
-◈ Meet the Creator
+◈ THE CREATOR
 
 Nipunj Tripathi
 
 Creator and developer of Omnexus AI.
 
-An independent project built through curiosity, experimentation and a passion for artificial intelligence and software development.
+An independent project exploring artificial intelligence, information retrieval and software development.
 
 ---
 
-◈ Be Part of the Journey
+<table>
+<tr>
+<td align="center">OMNEXUS AI
 
-If Omnexus AI interests you:
-
-- ⭐ Star the repository.
-- 🍴 Fork and experiment.
-- 🚀 Explore the live demo.
-- 🤝 Contribute improvements.
-- 📢 Share it with the developer community.
-
-Every genuine contribution makes open-source development stronger.
-
----
-
-<p align="center">✦ OMNEXUS AI
-
-Intelligence. Connected.
+Intelligence, connected.
 
 Explore. Retrieve. Understand.
 
-Built with curiosity. Powered by AI.
+<br><a href="https://omnexusai.streamlit.app/">
+  <strong>EXPERIENCE OMNEXUS AI ↗</strong>
+</a><br><br>
 
-</p>
+If you find this project interesting, consider giving it a ⭐ on GitHub.
+
+</td>
+</tr>
+</table>
